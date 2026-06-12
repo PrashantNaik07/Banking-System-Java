@@ -16,5 +16,6 @@
 3. Run:
    java Main
 
-## Author
-Internship Project - Java
+INTERNID - CITS3195
+
+
